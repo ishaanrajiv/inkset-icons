@@ -83,4 +83,82 @@ export const aliases = {
   Hourglass: "countdown sand", Calculator: "math keypad", Briefcase: "work business",
   Project: "workflow hierarchy", "Time log": "timesheet duration", "Recurring task": "repeat todo",
   "Work queue": "pending tasks", "Quick note": "compose write", Meeting: "presentation conference",
+
+  // Devices
+  Laptop: "notebook computer", Tablet: "slate touch screen",
+  Desktop: "computer tower workstation", Television: "tv screen display",
+  Watch: "wrist smartwatch", Mouse: "computer pointer", Trackpad: "touchpad gesture",
+  Stylus: "pencil pen input", Remote: "tv controller", Gamepad: "controller gaming console",
+  Earbuds: "earphones audio", Speaker: "audio loudspeaker", Soundbar: "tv audio",
+  Webcam: "video camera", Projector: "presentation screen",
+  "VR headset": "goggles virtual reality", Scanner: "flatbed digitize",
+  "Memory card": "sd microsd", "USB drive": "flash thumb drive",
+  "External drive": "hard disk ssd hdd", "Power cable": "charger cord connector",
+  Plug: "electric adapter", "SIM card": "cellular carrier chip", "Charging dock": "phone cradle",
+  "Screen mirror": "display output airplay",
+
+  // Network
+  Router: "wireless modem wifi", Ethernet: "rj45 cable wired",
+  "Network switch": "ethernet hub managed", LAN: "local area topology", Mesh: "nodes peer",
+  Hotspot: "tether wireless", Cellular: "signal bars mobile data",
+  "Cell tower": "radio antenna reception", "Wi-Fi password": "wifi secure network",
+  VPN: "private tunnel shield", Proxy: "relay reverse", "Access point": "wireless ap node",
+  "Data transfer": "bandwidth exchange upload download", "Network speed": "throughput bandwidth",
+  Latency: "ping delay", "IP address": "ipv4 ipv6 host", "Port forwarding": "nat redirect",
+  Pair: "connect devices link", Disconnect: "unplug break connection",
+  Satellite: "orbit communication",
+
+  // Infrastructure
+  "Server rack": "servers data center", "Storage array": "disks raid",
+  NAS: "network attached storage", "Cloud backup": "upload sync", Restore: "recover database",
+  Snapshot: "checkpoint image", "Virtual machine": "vm guest hypervisor",
+  Containers: "pods runtime", Cluster: "nodes distributed", "Load balancer": "traffic distribute",
+  Gateway: "network entrance", Tunnel: "route connection", Service: "daemon process",
+  Scheduler: "cron timer jobs", Processes: "running tasks",
+  "Health check": "heartbeat monitor uptime", Logs: "log journal debug", Backup: "save copy",
+  "Object storage": "bucket blobs", "Service outage": "downtime unavailable",
+
+  // Development
+  Branch: "git tree", "Pull request": "pr git code review", Commit: "git revision",
+  Merge: "join git", Fork: "split git", Diff: "changes compare patch",
+  Code: "source html brackets", Braces: "curly brackets", Command: "modifier key shortcut",
+  Regex: "regular expression wildcard", Bug: "issue insect", Build: "hammer compile",
+  Deploy: "rocket launch", Tests: "flask experiment unit test",
+  "Source package": "dependency module open box", API: "interface endpoints",
+  Webhook: "callback trigger", Variable: "parameter placeholder",
+  "Shell script": "command terminal file", Function: "formula method",
+
+  // Security
+  Certificate: "badge credentials signed", Fingerprint: "biometric touch",
+  "Face scan": "biometric recognition", Password: "pin secret passcode",
+  Passkey: "credential authentication", "Two factor": "2fa otp verification mfa",
+  "QR code": "scan matrix", Barcode: "product scan", Privacy: "hidden visibility off eye slash",
+  "Security key": "hardware token usb", "Secure storage": "safe vault",
+  "Account access": "identity permissions", Incognito: "private browsing glasses",
+  "Session expired": "timeout login", "Key ring": "keychain keys credentials",
+
+  // Home
+  "Light bulb": "lighting lamp idea", "Ceiling light": "pendant overhead",
+  Lamp: "desk table light", "Strip lights": "led band", Dimmer: "adjust lighting",
+  Switch: "toggle power", Socket: "outlet electricity plug", Fan: "ventilation blades",
+  "Air purifier": "clean filter air", Airflow: "wind breeze", "Air conditioner": "ac climate",
+  Thermostat: "climate heating control", "Robot vacuum": "cleaning robot floor",
+  Vacuum: "cleaner upright", "Security camera": "surveillance cctv", Doorbell: "visitor chime",
+  "Front door": "entry entrance", "Garage door": "shutter roller", Blinds: "shades slats",
+  Curtains: "drapes window", "Motion sensor": "movement presence", "Smoke alarm": "fire detector",
+  "Water leak": "flood moisture", Automation: "scene routine trigger", Hub: "bridge base station",
+
+  // Rooms
+  "Living room": "sofa couch lounge", Bedroom: "sleep bed", Kitchen: "cooking oven",
+  Dining: "table dinner", Office: "study desk", Bathroom: "bath tub", Laundry: "washing machine",
+  Garage: "car parking", Garden: "plant yard", Balcony: "terrace railing", Stairs: "steps floor",
+  Nursery: "baby cradle", Hallway: "corridor passage", Attic: "roof loft",
+  Basement: "cellar lower level",
+
+  // Energy
+  Electricity: "power lightning bolt", "Battery charging": "charge power",
+  "Solar panel": "sun photovoltaic pv", Efficiency: "eco leaf savings",
+  Temperature: "thermometer climate", Humidity: "moisture percent", Heating: "heat warm",
+  Cooling: "snowflake cold", "Air quality": "particles pollution aqi",
+  Meter: "consumption utility",
 };

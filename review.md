@@ -11,3 +11,13 @@ Agenda uses a vertical time rail. List view uses rows. An earlier pair used almo
 A repeated bar on each side of one waveform looked like a capital I. Audio tracks now uses separate lanes. The speaker in Read aloud, film strip in Film and record protruding from Album distinguish them from printed media. The two ten-second controls keep the digits upright.
 
 The optical audit flags similar masks for inspection. Closely related icons such as Zoom in and Zoom out should share their outer shape. The difference must survive at the smallest intended size. Uniform ink coverage is a poor target for different actions.
+
+## Devices and home
+
+The physical form has to survive without a name. Bedroom uses a side view with a headboard and pillow. Living room faces forward. Dining uses place settings after a bare table looked like Office. Compare Attic and Basement at 16 px and in one ink. Their shared section of a house needs a distinct roof and lower floor.
+
+Look for the differences between hardware and its state. A single solid bolt can mean electricity. Battery charging has an opening shaped like the bolt, so the battery remains visible in one ink. Doorbell gained a ringing edge and External drive a cable to distinguish both from Speaker.
+
+Cell tower has a mast. Hotspot has a phone. The ceiling access point sends its signal down and the desktop hub sends it up. LAN and Load balancer originally differed only in the shape of their endpoints. The latter now shows one input splitting into three arrows. Server outages preserve a piece of the server instead of using a generic close control.
+
+The lowest sizes are stress tests. Dense controls such as QR code and Meter are easier to distinguish at 20 px or larger. Keep a name beside specialised actions whose meaning depends on context.
