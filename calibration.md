@@ -1,0 +1,19 @@
+# Calibration
+
+The first twelve concepts are in bold. The two states of Bookmark count as one concept.
+
+| Family | Six concepts |
+| --- | --- |
+| Navigation | **Home**, **Search**, Menu, Back, Grid, More |
+| Actions | **Add**, Close, **Check**, Edit, Share, Delete |
+| Media | **Play**, **Pause**, Next, Rewind, Volume, Subtitles |
+| Reading | **Book**, Bookshelf, **Bookmark**, Chapters, Text size, Highlights |
+| System | Settings, **Download**, Upload, Refresh, Storage, Server |
+| Objects | **Folder**, Document, Calendar, **Camera**, Clock, **Headphones** |
+
+## Review sequence
+
+1. Compare the twelve silhouettes in a single ink. Check recognition without names. Inspect Search beside Add, Play beside Pause, and the spine and opening of Book.
+2. Restore the supporting layers. Check whether the arrow separates from its tray, and whether the two pages still read as a pair.
+3. Try toolbar, reading and transport controls. Compare sizes 12, 16, 20, 24, 32 and 48. Inspect both appearances, high contrast, focus and accessible names on each target platform before release.
+4. Record the preferred geometry and exceptions here. Finish the remaining 24 concepts before defining a stable export format or expanding the set.
