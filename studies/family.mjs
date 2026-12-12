@@ -1,13 +1,7 @@
 import { baseline, circle, line, path, quiet, rect } from "./drawings.mjs";
 
-// Openings stay transparent even when the two ink strengths are combined.
-const cut = d => `<path fill-rule="evenodd" d="${d}"/>`;
-const move = (transform, body) => `<g transform="${transform}">${body}</g>`;
-const ring = (cx, cy, r) => `M${cx-r} ${cy}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
-const slot = (x, y, length, h = 2) =>
-  `M${x+h/2} ${y}h${length-h}a${h/2} ${h/2} 0 0 1 0 ${h}h-${length-h}a${h/2} ${h/2} 0 0 1 0 -${h}Z`;
-const turn = (body, degrees) => move(`rotate(${degrees} 12 12)`, body);
-const stack = (positions, make) => positions.map(make).join("");
+import { cut, move, ring, slot, turn, stack } from "./geometry.mjs";
+
 const bullet = (x, y) => circle(x, y, 2.25);
 
 const navigation = {
@@ -33,13 +27,14 @@ const actions = {
 };
 
 const reverse = path("M11 6Q11 3.5 9 5L1.8 10.4Q0 12 1.8 13.6L9 19Q11 20.5 11 18Z");
+export const speaker = path("M2 10Q2 8 4 8H6L10 4.5Q12 3 12 5.5V18.5Q12 21 10 19.5L6 16H4Q2 16 2 14Z");
 const media = {
   Play: baseline.Play,
   Pause: baseline.Pause,
   Next: path("M3 6Q3 2.4 6 4.3L15 10Q18 12 15 14L6 19.7Q3 21.6 3 18Z") +
     rect(17.8, 4, 4.2, 16, 2.1),
   Rewind: reverse + move("translate(11 0)", reverse),
-  Volume: path("M2 10Q2 8 4 8H6L10 4.5Q12 3 12 5.5V18.5Q12 21 10 19.5L6 16H4Q2 16 2 14Z") +
+  Volume: speaker +
     quiet(line("M15.5 8.7Q18 12 15.5 15.3M19.2 5Q25 12 19.2 19", 2.55)),
   Subtitles: cut("M6 4H18Q22.5 4 22.5 8.5V15.5Q22.5 20 18 20H6Q1.5 20 1.5 15.5V8.5Q1.5 4 6 4Z" +
     slot(4, 10, 5) + slot(11, 10, 9) + slot(4, 14, 10) + slot(16, 14, 4)),
