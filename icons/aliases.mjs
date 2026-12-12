@@ -1,7 +1,7 @@
 export const aliases = {
   Back: "previous chevron left", Forward: "next chevron right", More: "ellipsis options",
-  Grid: "tiles layout", "Open externally": "external link new window", Location: "map marker gps",
-  Expand: "fullscreen maximize", Collapse: "exit fullscreen minimize", Menu: "hamburger",
+  Grid: "tiles layout", "Open externally": "move to window external link new window", Location: "map marker gps",
+  Expand: "enter fullscreen maximize", Collapse: "exit fullscreen minimize", Menu: "hamburger",
   Search: "find magnifier", Add: "plus new create", Close: "cancel dismiss x", Check: "done tick",
   Edit: "pencil write", Delete: "trash remove bin", Minus: "subtract remove", Copy: "duplicate",
   Paste: "clipboard", Cut: "scissors", Link: "url chain", Send: "paper plane", Save: "disk",
@@ -60,7 +60,7 @@ export const aliases = {
   "Add to queue": "enqueue playlist",
   "List view": "layout rows", "Shelf view": "layout shelves", Dashboard: "overview panels",
   Window: "browser frame", "Split view": "two panes", "New tab": "add browser",
-  "Jump to top": "scroll start", "Jump to end": "scroll bottom", "Choose item": "picker chevron up down",
+  "Jump to top": "move up scroll start", "Jump to end": "move down scroll bottom", "Choose item": "show options picker chevron up down",
   History: "recent clock", "Sign in": "login enter", "Sign out": "logout exit",
   "Zoom in": "magnify increase", "Zoom out": "reduce shrink", "Find text": "search text",
   "Drag handle": "grip reorder move", "Select items": "select multiple", Pointer: "mouse cursor",
@@ -161,4 +161,108 @@ export const aliases = {
   Temperature: "thermometer climate", Humidity: "moisture percent", Heating: "heat warm",
   Cooling: "snowflake cold", "Air quality": "particles pollution aqi",
   Meter: "consumption utility",
+
+  // Messaging
+  Reply: "respond email", "Reply all": "respond everyone email",
+  "Forward message": "send on email", Conversation: "discussion chat bubbles",
+  Thread: "nested replies", Typing: "composing dots chat", "Voice message": "audio chat sound",
+  "New message": "compose chat start", "Mark unread": "new notification unread",
+  Delivered: "double check receipt status", "Read mail": "open email envelope",
+  Mailbox: "post letter", Spam: "junk unwanted email", Mention: "at sign username",
+  Hashtag: "pound tag channel", Drafts: "unsent email", Newsletter: "subscribe mailing list",
+  Outbox: "outgoing mail", Poll: "survey vote", Feedback: "review rating",
+
+  // Community
+  Call: "telephone dial handset", "End call": "hang up disconnect",
+  "Incoming call": "receive phone", "Outgoing call": "dialled phone",
+  "Missed call": "declined telephone", Voicemail: "answering machine",
+  "Camera off": "video disabled slash", "Mic off": "microphone muted slash",
+  "Share screen": "presentation broadcast desktop", Contacts: "address book",
+  "Contact card": "business vcard badge", Invite: "add person user follow",
+  Assignee: "assigned user check", Team: "group members",
+  Organisation: "organization company building", Announcement: "broadcast megaphone loudspeaker",
+  Notifications: "ringing bell alerts", "Do not disturb": "silence dnd focus",
+  "Raise hand": "speaker request participation", "Shared link": "share nodes distribute",
+
+  // Reactions
+  Smile: "happy emoji face", Neutral: "indifferent face", Sad: "unhappy frown",
+  Laugh: "happy grin joy", Surprised: "shock wow", Angry: "upset mad",
+  "Thumbs up": "like approve", "Thumbs down": "dislike downvote",
+  "Broken heart": "heartbreak unlike", Sparkles: "shine magic stars", Celebrate: "party popper",
+  Gift: "present box birthday", Trophy: "cup win award", Medal: "prize ribbon",
+  Crown: "king queen premium", Sticker: "peel decal", "Quality badge": "rosette award",
+  "High five": "hands applause", Confetti: "party pieces", "Cheer on": "heart appreciation",
+
+  // Typesetting
+  Heading: "title h1 header", "Body text": "prose copy", "Text colour": "text color tint",
+  "Change case": "upper lower case", "Small caps": "uppercase capitals",
+  Superscript: "exponent power raised", Subscript: "index lowered", Ligature: "joined letters fi",
+  Kerning: "letter pair spacing", Baseline: "descender font",
+  "Clear formatting": "remove styles reset", Indent: "tab increase", Outdent: "dedent decrease",
+  "Line break": "return left newline", "Page break": "pagination break",
+  "Horizontal rule": "divider separator line", "Spell check": "spelling grammar",
+  "Text direction": "right to left rtl ltr", "Find and replace": "substitute search",
+  "Remove link": "unlink broken chain",
+
+  // Layout
+  Layers: "stack planes", "Bring forward": "arrange front raise",
+  "Send backward": "arrange back lower", "Group objects": "combine selection",
+  Ungroup: "separate objects", "Align top": "vertical start",
+  "Align middle": "vertical center centre", "Align bottom": "vertical end",
+  "Distribute horizontally": "space across", "Distribute vertically": "space down",
+  Ruler: "measure length", Guides: "margin alignment lines", Snap: "magnet grid",
+  Artboard: "canvas frame", "Auto layout": "flow arrangement", Resize: "scale dimensions",
+  Transform: "bounds handles", Columns: "side by side", Rows: "horizontal layout",
+  Masonry: "staggered grid waterfall",
+
+  // Illustration
+  "Paint brush": "brush painting draw", "Paint roller": "paint wall", Fill: "bucket colour color",
+  Eyedropper: "pipette sample", Eraser: "rubber erase", "Stroke width": "thickness line weight",
+  Opacity: "transparency alpha", Gradient: "ramp fade", Swatches: "colour color fan",
+  "Vector path": "bezier anchor curve", Freehand: "scribble sketch", Lasso: "select freeform",
+  Shapes: "geometry shapes", Union: "boolean combine", Subtract: "difference boolean minus",
+  Intersect: "boolean intersection", "Exclude overlap": "xor boolean",
+  "Corner radius": "rounded corners", "Stroke style": "dashed dotted", Pattern: "motif repeat",
+
+  // Photography
+  Crop: "trim bounds", "Rotate right": "clockwise turn", "Rotate left": "counterclockwise turn",
+  "Flip horizontal": "mirror left right", "Flip vertical": "mirror up down",
+  Aperture: "shutter lens diaphragm", Exposure: "ev light", Saturation: "chroma vivid",
+  "White balance": "temperature tint", Panorama: "wide landscape", Portrait: "person camera",
+  Viewfinder: "target focus", "Switch camera": "front rear selfie", Burst: "continuous photos",
+  "Camera timer": "self timer shutter", "Film negative": "analog developed",
+  Histogram: "levels frequency", "Image adjustments": "sliders effects",
+  "Depth of field": "focus blur bokeh", "Photo albums": "picture gallery library",
+
+  // Studio
+  Trim: "clip ends duration", "Split clip": "slice divide", Transition: "crossfade dissolve",
+  Keyframe: "animation diamond", "Edit marker": "cue point timeline",
+  "Frame forward": "next still step", "Frame back": "previous still step",
+  "Speed ramp": "velocity time remap", "Screen recording": "capture display",
+  Transcript: "speech transcription", Reel: "cinema spool", "Fade in": "audio swell",
+  "Fade out": "audio tail", Stereo: "channels sound", "Sound check": "audio level test",
+  Metronome: "tempo bpm beat", Piano: "keys keyboard", Guitar: "strings instrument",
+  Drums: "percussion kit", "Loop region": "repeat selection",
+
+  // Charts
+  "Trend up": "increase rising positive", "Trend down": "decrease falling negative",
+  "Line chart": "graph series", "Bar chart": "horizontal bars", "Column chart": "vertical bars",
+  "Area chart": "filled graph", "Stacked chart": "stacked columns", "Pie chart": "sector share",
+  "Donut chart": "doughnut ring chart", "Scatter plot": "points correlation",
+  Heatmap: "matrix heat map", Candlesticks: "ohlc market",
+  "Box plot": "quartiles whiskers distribution", "Bell curve": "normal distribution gaussian",
+  "Bubble chart": "packed circles", "Radar chart": "spider web",
+  "Funnel chart": "conversion stages", Treemap: "nested hierarchy",
+  "Waterfall chart": "bridge contributions", Comparison: "compare side by side",
+
+  // Data
+  Table: "spreadsheet cells", "Freeze row": "pin header table", "Merge cells": "join columns",
+  "Pivot table": "summarize spreadsheet", "Sort ascending": "low to high order",
+  "Sort descending": "high to low order", "Clear filters": "remove funnel reset",
+  "Group by": "aggregate categories", "Filter rules": "conditions selections",
+  "Data source": "dataset connection", "Data import": "load spreadsheet",
+  "Data export": "download csv", "Flow chart": "workflow nodes",
+  "Decision tree": "logic branches", Sum: "total sigma", Average: "mean stats",
+  Percent: "percentage rate", "Data range": "interval slider",
+  Forecast: "projection prediction future", Report: "analytics document",
 };

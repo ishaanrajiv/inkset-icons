@@ -19,6 +19,7 @@ Run `node studies/compare.mjs` and open `out/index.html` directly. The catalogue
 | 1 | 84 | 120 | Everyday actions and objects |
 | 2 | 130 | 250 | Reading, playback, navigation, files and productivity |
 | 3 | 150 | 400 | Devices, infrastructure, networking, development, security and home |
+| 4 | 200 | 600 | Communication, editing, photography, studio controls, charts and data |
 
 The [index](icons/index.mjs) assigns each concept to one phase and family. A compact drawing and a saved state never increase the concept count. Keep identifiers unique, add meaningful [search terms](icons/aliases.mjs), and include only drawings that solve a distinct problem.
 

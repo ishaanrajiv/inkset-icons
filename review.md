@@ -21,3 +21,13 @@ Look for the differences between hardware and its state. A single solid bolt can
 Cell tower has a mast. Hotspot has a phone. The ceiling access point sends its signal down and the desktop hub sends it up. LAN and Load balancer originally differed only in the shape of their endpoints. The latter now shows one input splitting into three arrows. Server outages preserve a piece of the server instead of using a generic close control.
 
 The lowest sizes are stress tests. Dense controls such as QR code and Meter are easier to distinguish at 20 px or larger. Keep a name beside specialised actions whose meaning depends on context.
+
+## Communication and creation
+
+The direction of a call and the slash on a muted input are essential. Both carry full ink. The original voice note and poll used the same bubble with vertical bars. Poll now uses horizontal choices. Read the two without labels at 16 px.
+
+Rows and Columns share a frame. The three alignment controls keep objects at full strength and guides at 60%. Union, Subtract, Intersect and Exclude overlap use the same two locations. Changing the result while holding the geometry steady makes the toolbar easier to scan.
+
+Depth of field uses two offset discs after its original ring looked identical to Stereo. A film edge above and below distinguishes a frame step from a track skip. Compare these controls with playback at 16 px. Explanatory labels remain particularly useful for editing commands and specialist charts.
+
+On small screens, retain distinctions in data with the accompanying text and the chart itself. An icon can identify the chart type. Its shape does not encode actual values.

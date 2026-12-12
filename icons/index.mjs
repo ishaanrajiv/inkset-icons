@@ -7,6 +7,10 @@ import { Status, Workspace } from "./workspace.mjs";
 import { Devices, Network } from "./devices.mjs";
 import { Infrastructure, Development } from "./infrastructure.mjs";
 import { Security, Home, Rooms, Energy } from "./home.mjs";
+import { Messaging, Community, Reactions } from "./communication.mjs";
+import { Typesetting, Layout, Illustration } from "./editing.mjs";
+import { Photography, Studio } from "./studio.mjs";
+import { Charts, Data } from "./data.mjs";
 import { compact } from "./compact.mjs";
 import { aliases } from "./aliases.mjs";
 
@@ -16,6 +20,9 @@ export const phases = [
   { name: "Essentials", groups: additions },
   { name: "Reading and playback", groups: { Library, Reader, Playback, Workspace, Status, Files, Productivity } },
   { name: "Devices and home", groups: { Devices, Network, Infrastructure, Development, Security, Home, Rooms, Energy } },
+  { name: "Communication and creation", groups: {
+    Messaging, Community, Reactions, Typesetting, Layout, Illustration, Photography, Studio, Charts, Data,
+  } },
 ];
 export const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 export const entries = phases.flatMap(({ groups }, phase) =>
