@@ -1,10 +1,18 @@
 # Icons
 
-Original interface icons for Apple platforms and the web. Private, in calibration. No published package or licence yet.
+Original interface icons for Apple platforms and the web. Private, in visual review. No published package or licence yet.
+
+## Essentials
+
+Run `node --test` to check the drawings. Run `node studies/compare.mjs` to build the offline catalogue. Open `out/index.html` directly from disk.
+
+The collection has 120 concepts across six families. Open `out/index.html#new` or select **New only** to isolate the 84 additions. Search by name or synonym, filter by family, then open an icon to inspect it at six sizes. Use the arrow keys to step through the filtered results and Escape to return. Bookmark includes a saved state. One ink previews the silhouettes.
+
+The [collection](studies/essentials.mjs) extends the [approved drawings](studies/family.mjs). The additional Bookmark state counts as part of one concept.
 
 ## Calibration
 
-Run `node --test` to check the drawings. Run `node studies/compare.mjs` to build the full 36-icon calibration sheet in `out/index.html`. Open it directly from disk.
+Open `out/calibration.html` for the approved 36-icon calibration sheet.
 
 Open `out/baseline.html` for the approved first twelve, `out/directions.html` for the original three directions and `out/corners.html` for the Home and Folder follow-up. The enlarged pair shows the geometry. The size selector controls the two toolbar rows.
 

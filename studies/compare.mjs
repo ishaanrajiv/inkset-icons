@@ -1,3 +1,4 @@
+import { library } from "./library.mjs";
 import { catalogue } from "./catalogue.mjs";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { baseline, boldCorners, directions, drawings } from "./drawings.mjs";
@@ -27,7 +28,12 @@ const family = page.replace("Icon studies · 01", "Icons · Bold")
   .replace("Icon studies", "Bold · 36 icons")
   .replace("<!-- drawings -->", catalogue)
   .replace("</style>", readFileSync(new URL("catalogue.css", import.meta.url), "utf8") + "</style>");
-writeFileSync(new URL("index.html", out), family);
+writeFileSync(new URL("calibration.html", out), family);
+const review = page.replace("Icon studies · 01", "Icons · Essentials")
+  .replace("Icon studies", "Bold · Essentials")
+  .replace("<!-- drawings -->", library)
+  .replace("</style>", readFileSync(new URL("library.css", import.meta.url), "utf8") + "</style>");
+writeFileSync(new URL("index.html", out), review);
 
 const columns = ["Original Bold", "Midpoint", "Soft corners"].map((label, i) => {
   const icons = boldCorners(1 - i / 2);

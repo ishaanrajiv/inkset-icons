@@ -42,7 +42,7 @@ b{border-radius:40px;padding:7px 15px;color:var(--on-lit);background:var(--lit);
 <script>
 function update(){
   document.body.style.setProperty("--size",document.querySelector("#size").value+"px");
-  for(const input of document.querySelectorAll("input"))document.body.classList.toggle(input.id,input.checked);
+  for(const input of document.querySelectorAll("nav input"))document.body.classList.toggle(input.id,input.checked);
 }
 document.addEventListener("change",update);
 update();
