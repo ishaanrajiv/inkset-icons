@@ -6,6 +6,10 @@ const rect = (x,y,w,h,r) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" 
 const circle = (x,y,r) => `<circle cx="${x}" cy="${y}" r="${r}"/>`;
 const line = (d,w) => `<path d="${d}" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="${w}"/>`;
 
+const folder = (radius, overlap = 0) => quiet(path(
+  `M2 ${10+overlap}V6Q2 4 4 4H9L12 7H19Q22 7 22 10V${10+overlap}Z`
+)) + rect(2,10,20,10,radius);
+
 export function drawings(i) {
   const pick = (...values) => values[i];
   const weight = pick(2, 2.7, 3.5);
@@ -31,10 +35,36 @@ export function drawings(i) {
     Saved: line(ribbon,2) + path(ribbon),
     Download: line("M12 3V14M7.5 10L12 14.5 16.5 10",weight) +
       quiet(line(`M4 16V17Q4 20 ${4+radius} 20H${20-radius}Q20 20 20 17V16`,weight)),
-    Folder: quiet(path("M2 10V6Q2 4 4 4H9L12 7H19Q22 7 22 10Z")) + rect(2,10,20,10,radius),
+    Folder: folder(radius),
     Camera: quiet(path("M8 6L9.5 3H14.5L16 6Z")) +
       `<g fill-rule="evenodd">${path(`M${2+radius} 6H${22-radius}Q22 6 22 ${6+radius}V${20-radius}Q22 20 ${22-radius} 20H${2+radius}Q2 20 2 ${20-radius}V${6+radius}Q2 6 ${2+radius} 6Z M16 13a4 4 0 1 0-8 0a4 4 0 1 0 8 0Z`)}</g>` + circle(12,13,pick(1.6,2,2.4)),
     Headphones: quiet(line("M3.5 14V11a8.5 8.5 0 0 1 17 0V14",weight)) +
       rect(2,12,bar+1,9,radius) + rect(21-bar,12,bar+1,9,radius),
   };
 }
+
+// Hold the Bold footprint, doorway and ink constant. Adjust the roof,
+// shoulders and base independently of the other icons' corner radii.
+export function boldCorners(amount) {
+  if (amount < 0 || amount > 1 || !Number.isFinite(amount)) throw new RangeError("Expected 0 to 1");
+  const icons = drawings(2);
+  if (amount === 1) return icons;
+  const mix = (a, b) => a + (b - a) * amount;
+  const shoulder = mix(1.5, 3);
+  const peak = mix(2, 3.5);
+  const base = mix(3, 6);
+  // Round the peak around the same apex and maintain vertical side walls.
+  const roofY = 2.4 + .4 * peak;
+  const eaveY = 9 - .83 * shoulder;
+  const side = mix(11, 12);
+  const foot = mix(18.5, 16);
+  icons.Home = path(`M2 ${side}Q2 9 ${2+shoulder} ${eaveY}L${12-peak} ${roofY}
+    Q12 ${4.8-roofY} ${12+peak} ${roofY}L${22-shoulder} ${eaveY}Q22 9 22 ${side}
+    V${foot}Q22 21.5 ${22-base} 21.5H14V16Q14 14 12 14Q10 14 10 16V21.5H${2+base}Q2 21.5 2 ${foot}Z`);
+  const corner = mix(2.6, 3.6);
+  icons.Folder = folder(corner, corner);
+  return icons;
+}
+
+// The first twelve concepts set the weight for future additions.
+export const baseline = Object.freeze(boldCorners(.5));

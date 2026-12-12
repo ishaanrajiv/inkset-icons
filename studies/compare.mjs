@@ -1,20 +1,39 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { directions, drawings } from "./drawings.mjs";
+import { baseline, boldCorners, directions, drawings } from "./drawings.mjs";
 
 const page = readFileSync(new URL("comparison.html", import.meta.url), "utf8");
-const rows = directions.map((name, index) => {
-  const icons = drawings(index);
+function row(icons, heading) {
   const icon = key => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">${icons[key]}</svg>`;
   const grid = Object.keys(icons).map(key =>
     `<div role="img" aria-label="${key}">${icon(key)}<small>${key}</small></div>`).join("");
-  return `<section><h2>${"ABC"[index]} <span>${name}</span></h2>
+  return `<section><h2>${heading}</h2>
     <div class="grid">${grid}</div>
     <div class="examples">
       <div aria-label="Toolbar">${icon("Home")}${icon("Search")}${icon("Add")}</div>
       <div>${icon("Book")} Chapter 4 ${icon("Bookmark")}</div>
       <div>${icon("Headphones")}<b>${icon("Play")} Play</b>${icon("Download")}</div>
     </div></section>`;
-}).join("");
+}
+const rows = directions.map((name, i) => row(drawings(i), `${"ABC"[i]} <span>${name}</span>`)).join("");
 const out = new URL("../out/", import.meta.url);
 mkdirSync(out, { recursive: true });
-writeFileSync(new URL("index.html", out), page.replace("<!-- drawings -->", rows));
+writeFileSync(new URL("directions.html", out), page.replace("<!-- drawings -->", rows));
+const current = page.replace("Icon studies · 01", "Icons · Calibration")
+  .replace("Icon studies", "Icons")
+  .replace("<!-- drawings -->", row(baseline, "Bold <span>Calibration set</span>"));
+writeFileSync(new URL("index.html", out), current);
+
+const columns = ["Original Bold", "Midpoint", "Soft corners"].map((label, i) => {
+  const icons = boldCorners(1 - i / 2);
+  const icon = key => `<svg aria-label="${key}" role="img" viewBox="0 0 24 24" fill="currentColor">${icons[key]}</svg>`;
+  return `<section><h2>${i + 1} <span>${label}</span></h2>
+    <div class="pair">${icon("Home")}${icon("Folder")}</div>
+    <div class="strip">${icon("Home")}${icon("Search")}${icon("Folder")}${icon("Add")}</div>
+    <div class="strip inverse">${icon("Home")}${icon("Search")}${icon("Folder")}${icon("Add")}</div>
+    </section>`;
+}).join("");
+const corners = page.replace("Icon studies · 01", "Bold · Home and Folder")
+  .replace("Icon studies", "Bold · Home and Folder")
+  .replace("<!-- drawings -->", `<article>${columns}</article>`)
+  .replace("</style>", readFileSync(new URL("corners.css", import.meta.url), "utf8") + "</style>");
+writeFileSync(new URL("corners.html", out), corners);
