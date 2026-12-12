@@ -1,3 +1,4 @@
+import { cataloguePage } from "../catalogue/build.mjs";
 import { library } from "./library.mjs";
 import { catalogue } from "./catalogue.mjs";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -33,7 +34,8 @@ const review = page.replace("Icon studies · 01", "Icons · Essentials")
   .replace("Icon studies", "Bold · Essentials")
   .replace("<!-- drawings -->", library)
   .replace("</style>", readFileSync(new URL("library.css", import.meta.url), "utf8") + "</style>");
-writeFileSync(new URL("index.html", out), review);
+writeFileSync(new URL("essentials.html", out), review);
+writeFileSync(new URL("index.html", out), cataloguePage());
 
 const columns = ["Original Bold", "Midpoint", "Soft corners"].map((label, i) => {
   const icons = boldCorners(1 - i / 2);

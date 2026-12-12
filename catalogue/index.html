@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bold · Interface icons</title>
+<style>
+@font-face{font-family:Geist;font-weight:100 900;src:url(data:font/woff2;base64,{{font}}) format("woff2")}
+{{css}}
+</style>
+<main>
+  <header>
+    <h1>Bold <span>Interface icons</span></h1>
+    <nav aria-label="Appearance">
+      <label>Size <select id="size"><option>12</option><option>16</option><option>20</option><option selected>24</option><option>32</option><option>48</option></select> px</label>
+      <label><input id="mono" type="checkbox">One ink</label>
+      <label><input id="blind" type="checkbox">Hide names</label>
+      <label><input id="dark" type="checkbox">Dark</label>
+    </nav>
+  </header>
+  <div class="filters">
+    <label class="search">{{search}}<input id="query" type="search" placeholder="Find an icon" autocomplete="off" aria-label="Search icons"></label>
+    <select id="phase" aria-label="Phase"><option value="">All phases</option></select>
+    <select id="family" aria-label="Family"><option value="">All families</option></select>
+  </div>
+  <div class="toolbar">
+    <output id="count"></output>
+    <button type="button" id="show-picks" aria-pressed="false">Shortlist <span id="pick-count">0</span></button>
+    <button type="button" id="save-picks" hidden>Save list</button>
+    <button type="button" id="reset" hidden>Clear filters</button>
+  </div>
+  <article aria-label="Icons"></article>
+  <p id="empty" hidden></p>
+  <footer>Press / to search. Select a drawing to inspect it, then use ← and → to compare. Shortlists stay on this device when local storage is available.</footer>
+</main>
+<dialog aria-labelledby="name">
+  <form method="dialog"><button value="close" aria-label="Close preview">{{close}}</button></form>
+  <div aria-live="polite" aria-atomic="true">
+    <h2 id="name"></h2>
+    <p id="details"></p>
+  </div>
+  <div class="sample"></div>
+  <div class="sizes"></div>
+  <div class="samples"><span></span><b></b></div>
+  <label id="save-state" hidden><input type="checkbox" id="saved">Saved</label>
+  <p id="optical" hidden>Uses a compact drawing at 16 px and below.</p>
+  <div class="controls">
+    <button type="button" id="mark" aria-pressed="false">Shortlist</button>
+    <button type="button" id="copy">Copy SVG</button>
+    <a id="download" download>Save SVG</a>
+  </div>
+  <div class="step">
+    <button type="button" id="prev" aria-label="Previous icon">{{back}}</button>
+    <output id="position"></output>
+    <button type="button" id="next" aria-label="Next icon">{{forward}}</button>
+  </div>
+  <output id="notice"></output>
+  <textarea readonly hidden aria-label="SVG source"></textarea>
+</dialog>
+<script id="data" type="application/json">{{data}}</script>
+<script>
+{{js}}
+</script>
+<!-- Geist
+{{licence}}
+-->
+</html>
