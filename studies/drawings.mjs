@@ -1,10 +1,10 @@
 // Optical studies on a 24-unit grid. The paths inherit the control's ink.
 export const directions = ["Precise", "Soft", "Bold"];
-const path = d => `<path d="${d}"/>`;
-const quiet = body => `<g opacity=".6">${body}</g>`;
-const rect = (x,y,w,h,r) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"/>`;
-const circle = (x,y,r) => `<circle cx="${x}" cy="${y}" r="${r}"/>`;
-const line = (d,w) => `<path d="${d}" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="${w}"/>`;
+export const path = d => `<path d="${d}"/>`;
+export const quiet = body => `<g opacity=".6">${body}</g>`;
+export const rect = (x,y,w,h,r) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"/>`;
+export const circle = (x,y,r) => `<circle cx="${x}" cy="${y}" r="${r}"/>`;
+export const line = (d,w) => `<path d="${d}" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="${w}"/>`;
 
 const folder = (radius, overlap = 0) => quiet(path(
   `M2 ${10+overlap}V6Q2 4 4 4H9L12 7H19Q22 7 22 10V${10+overlap}Z`

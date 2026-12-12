@@ -1,6 +1,6 @@
 # Calibration
 
-The first twelve concepts are in bold. The two states of Bookmark count as one concept.
+The approved twelve are in bold. The other 24 are drawn and ready for review. The two states of Bookmark count as one concept.
 
 | Family | Six concepts |
 | --- | --- |
@@ -19,7 +19,7 @@ Keep structural edges legible. Let naturally round forms such as the headphone b
 
 ## Review sequence
 
-1. Compare the twelve silhouettes in a single ink. Check recognition without names. Inspect Search beside Add, Play beside Pause, and the spine and opening of Book.
+1. Compare the 36 silhouettes in a single ink. Check recognition without names. Inspect Search beside Add, Play beside Pause, and the spine and opening of Book.
 2. Restore the supporting layers. Check whether the arrow separates from its tray, and whether the two pages still read as a pair.
 3. Try toolbar, reading and transport controls. Compare sizes 12, 16, 20, 24, 32 and 48. Inspect both appearances, high contrast, focus and accessible names on each target platform before release.
-4. Finish the remaining 24 concepts before defining a stable export format or expanding the set.
+4. Compare Share with Upload, Menu with Chapters and Storage with Server. Review the 24 additions before defining a stable export format or expanding the set.
