@@ -34,11 +34,23 @@ The [index](icons/index.mjs) assigns each concept to one phase and family. A com
 
 [Design language](https://github.com/ishaanrajiv/design/blob/main/DESIGN.md#interface-icons) · [Review notes](review.md)
 
+## Use in an app
+
+Run `node scripts/export.mjs` to generate both packages in `out/packages/`. Rebuilding replaces the generated folder. Keep any edits in the sources. No registry or network access is required.
+
+- **Web** includes individual SVGs, a symbol sprite and named JavaScript exports with TypeScript declarations.
+- **Apple** includes a local Swift package with a SwiftUI view and vector template assets for iOS, macOS and tvOS.
+- **Manifest** maps the same concept to each format. Both APIs select compact drawings at sizes up to 16 and offer the saved state for Bookmark.
+
+See the [integration examples](exports/README.md) for labelled controls and direct SVG use.
+
 ## Check a change
 
 Run `node --test`. Rebuild the catalogue before running the optional checks below. They require a local Playwright installation with Chromium. Set `BOLD_PLAYWRIGHT` to an absolute module path if Playwright is installed outside the checkout.
 
 - `node scripts/check-browser.mjs` exercises sizes, themes, keyboard controls, search, state, shortlist and SVG download without a network connection.
 - `node scripts/check-artwork.mjs` checks raster bounds, empty drawings and duplicates. Inspect `out/optical-audit.json` for close neighbours and unusual ink weights. A simple minus and a filled monitor naturally occupy different areas.
+
+After building the packages, `node scripts/check-exports.mjs` checks the web API against the emitted sprite in offline Chromium. Check the declarations with `tsc --module nodenext --target es2022 --strict --noEmit exports/web/verify.mts`. Use `swift test -j 4 --package-path out/packages/BoldIcons` for identifiers and variants. Linux also checks the source assets. Verify compiled template rendering in Xcode on the target platforms.
 
 The build preserves earlier studies as `out/essentials.html`, `out/calibration.html`, `out/baseline.html`, `out/directions.html` and `out/corners.html`. No package has been published. No licence for the drawings has been granted.
