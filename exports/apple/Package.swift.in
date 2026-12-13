@@ -1,0 +1,19 @@
+// swift-tools-version: 5.9
+import PackageDescription
+
+#if os(Linux)
+// SwiftPM on Linux can check the source SVGs. Xcode compiles them on Apple platforms.
+let art = Resource.copy("Resources")
+#else
+let art = Resource.process("Resources/Bold.xcassets")
+#endif
+
+let package = Package(
+    name: "BoldIcons",
+    platforms: [.iOS(.v15), .macOS(.v12), .tvOS(.v15)],
+    products: [.library(name: "BoldIcons", targets: ["BoldIcons"])],
+    targets: [
+        .target(name: "BoldIcons", resources: [art]),
+        .testTarget(name: "BoldIconsTests", dependencies: ["BoldIcons"])
+    ]
+)
