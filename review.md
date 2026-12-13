@@ -40,6 +40,8 @@ The bed in Hotel avoids the hospital meaning of a capital H. The train faces for
 
 The tennis racket has strings. The frying pan has a short handle near the horizontal. Earlier open circles on diagonal handles read as Search. The two window actions share a frame with an interior mark. Forecast conditions share a cloud with the identifying weather beneath it.
 
+A comparison across families caught three more similarities at toolbar size. Navigate points straight ahead to separate it from the folded paper plane in Send. Two tools project from an open Toolbox after a closed lid looked like Briefcase. Right click raises the active button and keeps it solid against the quieter body of the mouse.
+
 ## Review order
 
 1. Open the catalogue at 16 px, hide names and compare the silhouettes. Try both appearances. Switch to one ink to find any cue that depends entirely on opacity.

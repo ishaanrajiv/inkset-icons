@@ -34,7 +34,8 @@ export const Gestures = {
   "Edge swipe": quiet(rect(1.5,2,5.5,20,1.7)) + line("M9 12H22M18 8L22 12 18 16",3),
   Shake: quiet(line("M3 5Q0 12 3 19M21 5Q24 12 21 19",2.6)) + turn(rect(7,3,10,18,2.35),12),
   Hover: quiet(dot(8,7,6.75)) + at(6,6,cursor,.8),
-  "Right click": cut(box(4,1,16,22,8) + "M12 3.5Q17.5 3.5 17.5 9H12Z"),
+  "Right click": quiet(path("M4 12H20V15A8 8 0 0 1 4 15Z M4 10Q4 2 11 2V10Z")) +
+    path("M13 1Q20.5 1 20.5 9H13Z"),
   "Scroll wheel": mouse + line("M17.5 9L20 6 22.5 9M17.5 15L20 18 22.5 15",2.45),
   "Drag to resize": at(-.4,4,cursor,.83) + line("M13 2H22V11M14 10L22 2",2.65),
   "Touch target": quiet(stack([0,90,180,270],d=>turn(line("M2.5 8V2.5H8",2.8),d))) +

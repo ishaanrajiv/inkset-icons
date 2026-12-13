@@ -9,7 +9,7 @@ export const Maps = {
   Map: sides + quiet(path("M9 2L15 6V22L9 18Z")),
   "Current location": cut(ring(12,12,8.8)+ring(12,12,5.7)) + dot(12,12,3) +
     stack([0,90,180,270],a=>turn(rect(10.6,1,2.8,4,1.3),a)),
-  Navigate: path("M20 2Q23 .8 22 4L15 22Q13.5 24 12.7 21.8L10 14 2 11Q.5 10 2 9Z"),
+  Navigate: path("M10.3 2.7Q12 -.7 13.7 2.7L22 20.5Q22.6 23.2 20 22L12 18 4 22Q1.4 23.2 2 20.5Z"),
   Route: quiet(line("M6 5H16Q22 5 22 9Q22 13 16 13H7Q3 13 3 16Q3 19 8 19H16",2.85)) +
     dot(5,5,4.1) + dot(18.5,19,4),
   Waypoint: stop(6,6) + stop(18,18) +

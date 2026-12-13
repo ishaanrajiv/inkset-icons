@@ -15,8 +15,8 @@ export const Tools = {
     quiet(line("M3 4H21M3 20H21",2.25)),
   Clamp: path("M6 2H20V7H8V17H20V22H6Q3 22 3 19V5Q3 2 6 2Z") +
     quiet(line("M16 10V17M13 10H19",2.65)),
-  Toolbox: cut(box(1,7,22,15,2.75) + slot(2.5,12,6.5,2.5) + slot(15,12,6.5,2.5)+box(10.5,11,3,6,.7)) +
-    quiet(line("M7 7V3H17V7",3)),
+  Toolbox: path("M2 2L5 5 8 4.4 8.8 1C12.4 4 11.6 7.9 9.5 9.2L10.5 11H6L5.6 9.5Q.5 8 2 2Z M13.5 11L16 5.5 17 2 21 3.6 18.7 7 17.3 11Z") +
+    quiet(cut("M1 11H23L21.5 20Q21.2 22 19 22H5Q2.8 22 2.5 20Z" + slot(7.5,14.5,9,3))),
   Ladder: line("M5 2V22M19 2V22M5 6H19M5 12H19M5 18H19",3.05),
   Gloves: path("M2 11V6Q2 2 5 2Q9 2 9 6V9Q12 7 11 13L8 17H3Z M13 13Q12 7 15 9V6Q15 2 19 2Q22 2 22 6V13L20 17H15Z") +
     quiet(rect(3,18,6,4,1)+rect(15,18,6,4,1)),
