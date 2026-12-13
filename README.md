@@ -4,7 +4,7 @@ A private family of interface icons for Apple platforms and the web. Solid forms
 
 ## Browse
 
-Run `node studies/compare.mjs` and open `out/index.html` directly. The catalogue is a single offline file. It includes Geist under the [SIL Open Font License](catalogue/Geist-OFL.txt).
+The catalogue covers 960 concepts in 52 families. Run `node studies/compare.mjs` and open `out/index.html` directly. The catalogue is a single offline file. It includes Geist under the [SIL Open Font License](catalogue/Geist-OFL.txt).
 
 - Search by name or synonym. Filter by phase or family. Use `#new` for the latest phase, or `#phase-2` for a specific one.
 - Select an icon. Use the left and right keys to compare neighbours, Escape to close and / to search.
@@ -20,6 +20,7 @@ Run `node studies/compare.mjs` and open `out/index.html` directly. The catalogue
 | 2 | 130 | 250 | Reading, playback, navigation, files and productivity |
 | 3 | 150 | 400 | Devices, infrastructure, networking, development, security and home |
 | 4 | 200 | 600 | Communication, editing, photography, studio controls, charts and data |
+| 5 | 360 | 960 | Gestures, access, browsing, discovery, learning, travel, weather, activity, commerce and specialist tools |
 
 The [index](icons/index.mjs) assigns each concept to one phase and family. A compact drawing and a saved state never increase the concept count. Keep identifiers unique, add meaningful [search terms](icons/aliases.mjs), and include only drawings that solve a distinct problem.
 

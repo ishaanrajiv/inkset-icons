@@ -11,6 +11,16 @@ import { Messaging, Community, Reactions } from "./communication.mjs";
 import { Typesetting, Layout, Illustration } from "./editing.mjs";
 import { Photography, Studio } from "./studio.mjs";
 import { Charts, Data } from "./data.mjs";
+import { Access, Gestures } from "./interaction.mjs";
+import { Browser, Movement } from "./navigation.mjs";
+import { Discovery, Learning } from "./content.mjs";
+import { Maps, Places, Transport } from "./travel.mjs";
+import { Outdoors, Weather } from "./environment.mjs";
+import { Activity, Sport, Wellbeing } from "./activity.mjs";
+import { Commerce, Finance } from "./commerce.mjs";
+import { Food } from "./food.mjs";
+import { Computing } from "./computing.mjs";
+import { Science, Tools } from "./tools.mjs";
 import { compact } from "./compact.mjs";
 import { aliases } from "./aliases.mjs";
 
@@ -22,6 +32,14 @@ export const phases = [
   { name: "Devices and home", groups: { Devices, Network, Infrastructure, Development, Security, Home, Rooms, Energy } },
   { name: "Communication and creation", groups: {
     Messaging, Community, Reactions, Typesetting, Layout, Illustration, Photography, Studio, Charts, Data,
+  } },
+  { name: "Specialist tools and places", groups: {
+    Access, Gestures, Browser, Movement, Discovery, Learning,
+    Maps, Places, Transport,
+    Outdoors, Weather,
+    Activity, Sport, Wellbeing,
+    Commerce, Finance, Food,
+    Computing, Science, Tools,
   } },
 ];
 export const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

@@ -7,7 +7,7 @@ import { artwork as approved } from "../studies/essentials.mjs";
 import { cataloguePage } from "../catalogue/build.mjs";
 
 test("Phases have distinct concepts and stable identifiers", () => {
-  assert.deepEqual(phases.map((p, i) => entries.filter(e => e.phase === i).length), [36, 84, 130, 150, 200]);
+  assert.deepEqual(phases.map((p, i) => entries.filter(e => e.phase === i).length), [36, 84, 130, 150, 200, 360]);
   assert.equal(byId.size, entries.length);
   for (const e of entries) {
     assert.match(e.id, /^[a-z][a-z0-9]*(-[a-z0-9]+)*$/);

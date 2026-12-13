@@ -31,3 +31,18 @@ Rows and Columns share a frame. The three alignment controls keep objects at ful
 Depth of field uses two offset discs after its original ring looked identical to Stereo. A film edge above and below distinguishes a frame step from a track skip. Compare these controls with playback at 16 px. Explanatory labels remain particularly useful for editing commands and specialist charts.
 
 On small screens, retain distinctions in data with the accompanying text and the chart itself. An icon can identify the chart type. Its shape does not encode actual values.
+
+## Specialist tools and places
+
+Pinch and Spread fingers use distinct pairs of diagonal arrows. The first sketches placed both arrows above a hand, which made their directions hard to distinguish. A single finger indicates both Tap and Double tap. An extra ripple signals a repeated touch. Check that the direction remains apparent when the control is dimmed.
+
+The bed in Hotel avoids the hospital meaning of a capital H. The train faces forward. The bus shows its side and the tram its overhead connection. Check the three alongside one another. Half star cuts an opening into the approved Star so a fractional rating remains visible over arbitrary backgrounds.
+
+The tennis racket has strings. The frying pan has a short handle near the horizontal. Earlier open circles on diagonal handles read as Search. The two window actions share a frame with an interior mark. Forecast conditions share a cloud with the identifying weather beneath it.
+
+## Review order
+
+1. Open the catalogue at 16 px, hide names and compare the silhouettes. Try both appearances. Switch to one ink to find any cue that depends entirely on opacity.
+2. Inspect related controls together at 24 px, then at the smallest size required by the app. A 12 px stress test is useful. It does not establish a minimum size for every drawing.
+3. Use the shortlist for anything that needs a second look. Save the list before opening another copy of the catalogue. Browser storage can be specific to the file path.
+4. Check the intended names, focus states, hit targets and contrast on real controls before adoption.

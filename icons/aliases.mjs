@@ -245,7 +245,7 @@ export const aliases = {
   Drums: "percussion kit", "Loop region": "repeat selection",
 
   // Charts
-  "Trend up": "increase rising positive", "Trend down": "decrease falling negative",
+  "Trend up": "trending increase rising positive", "Trend down": "decrease falling negative",
   "Line chart": "graph series", "Bar chart": "horizontal bars", "Column chart": "vertical bars",
   "Area chart": "filled graph", "Stacked chart": "stacked columns", "Pie chart": "sector share",
   "Donut chart": "doughnut ring chart", "Scatter plot": "points correlation",
@@ -265,4 +265,195 @@ export const aliases = {
   "Decision tree": "logic branches", Sum: "total sigma", Average: "mean stats",
   Percent: "percentage rate", "Data range": "interval slider",
   Forecast: "projection prediction future", Report: "analytics document",
+
+  // Access
+  Wheelchair: "accessible mobility", Hearing: "ear listen", "Low vision": "sight half eye",
+  Braille: "tactile dots", "Voice control": "spoken commands speech",
+  "Colour filters": "color vision blindness", "Reduce motion": "animation reduced",
+  "Reduce transparency": "opacity disabled", "Mono audio": "monaural sound",
+  "Assistive touch": "floating accessibility button", "Switch control": "adaptive input",
+  "Display zoom": "screen magnification", "Keyboard shortcuts": "hotkeys key commands",
+  "Dwell control": "pointer timer", Haptics: "vibrate feedback",
+  "Audio output": "sound speakers destination", "Closed captions": "cc subtitles accessibility",
+  "Focus ring": "keyboard highlight", "Live text": "recognition ocr",
+  "Audio balance": "left right panning",
+
+  // Gestures
+  Tap: "touch hand finger", "Double tap": "two taps repeat", "Press and hold": "long press timer",
+  Swipe: "hand slide across", Scroll: "hand vertical drag",
+  "Two finger scroll": "trackpad gesture", Pinch: "zoom out hand",
+  "Spread fingers": "zoom in pinch open", Twist: "rotate gesture", Drag: "move hold",
+  Drop: "release deposit", Pan: "move arrows four ways", "Edge swipe": "swipe from side",
+  Shake: "phone motion", Hover: "cursor over", "Right click": "secondary context menu",
+  "Scroll wheel": "mouse middle button", "Drag to resize": "cursor sizing",
+  "Touch target": "hit area tap", Dismiss: "pull down close",
+
+  // Browser
+  Browser: "web window www", "Address bar": "url location omnibox",
+  "Tab overview": "tabs windows", "Close tab": "remove page", "Pin tab": "keep open",
+  "Reopen tab": "undo closed page", "Tab group": "collection windows",
+  "Reading list": "bookmarks later", "Reader mode": "article view",
+  "Site settings": "permissions preferences", Extensions: "plugin puzzle",
+  Cookies: "site data storage", "RSS feed": "subscribe syndication",
+  "Page source": "view html code", "Private window": "incognito browsing secure",
+  "Content blocker": "ads filter", "Web app": "pwa install", "Sidebar right": "inspector panel",
+  "Pop up": "overlay window", "Clear history": "erase browsing data",
+
+  // Movement
+  "Arrow up right": "north east diagonal", "Arrow up left": "north west diagonal",
+  "Arrow down right": "south east diagonal", "Arrow down left": "south west diagonal",
+  "Double chevron right": "jump right fast", "Double chevron left": "jump left fast",
+  "First page": "beginning previous", "Last page": "end next",
+  "Return right": "turn down bent arrow", "Swap vertically": "reverse exchange up down",
+  Reorder: "move list sequence", "Select all": "multiple check mark",
+
+  // Discovery
+  "Half star": "rating partial score", Watchlist: "save film later",
+  Resume: "continue watching playback", "Up next": "play next video", Episode: "show part",
+  Season: "series television volume", Trailer: "preview clip", Credits: "cast crew",
+  "Programme guide": "schedule tv epg program", Featured: "recommendations editors picks award",
+  Ticket: "admit pass event concert", Seat: "cinema booking", Theatre: "stage drama theater mask",
+  "Watch party": "together group viewing",
+  "Parental controls": "family safety child restrictions",
+  "Audio language": "dubbed speech track", "Release date": "premiere launch calendar",
+  Channels: "television station tv antenna",
+
+  // Learning
+  Graduation: "cap university degree", School: "education campus", Student: "learner scholar",
+  Lecture: "presentation teacher", Blackboard: "class chalk board",
+  Notebook: "journal spiral notes", Flashcards: "study cards revision", Quiz: "question exam",
+  Assignment: "homework exercise", "Lesson plan": "course reading", Abacus: "count math",
+  "Reading glasses": "spectacles vision", Quill: "feather writing", Footnote: "note reference",
+  Glossary: "vocabulary index", "Book discussion": "book club chat",
+  "Study group": "class students", Diploma: "degree certificate",
+
+  // Maps
+  Map: "atlas folded layers", "Current location": "gps centre center position crosshair",
+  Navigate: "location arrow navigation", Route: "itinerary journey path",
+  Waypoint: "stop via point", Destination: "finish flag endpoint",
+  "Turn right": "directions maneuver east", "Turn left": "directions maneuver west",
+  "U-turn": "turn back reverse", Roundabout: "traffic circle rotary",
+  "Offline map": "download directions", "Street view": "pedestrian panorama",
+  "Location off": "disable gps pin slash", Directions: "navigation turn sign",
+  "Road closure": "construction barrier detour", Distance: "measure between",
+  "Traffic lights": "signal intersection", "Add place": "save location new pin",
+  North: "heading orientation",
+
+  // Places
+  City: "skyline buildings urban", Village: "town houses rural",
+  Museum: "gallery history culture", Landmark: "monument obelisk", Castle: "fort heritage",
+  Bridge: "crossing river", Lighthouse: "beacon coastal", Hospital: "clinic medical centre",
+  Hotel: "accommodation stay", "Information desk": "visitor help reception", Park: "tree bench",
+  Fountain: "water plaza", Stadium: "venue arena", "Train station": "rail terminal",
+  Airport: "flight airfield", Tent: "camp campsite", "Post office": "mail postal",
+  Factory: "industrial plant", "Rest area": "break services",
+  "Parking garage": "covered car park",
+
+  // Transport
+  Car: "automobile drive", Taxi: "cab ride share", Bus: "coach public transit",
+  Train: "railway locomotive", Tram: "streetcar trolley", Subway: "metro underground",
+  Bicycle: "bike cycle", Scooter: "kick ride", Motorbike: "motorcycle",
+  Aeroplane: "airplane plane flight", Ferry: "ship harbour boat", Sailboat: "sailing yacht",
+  Truck: "delivery lorry freight", "Cable car": "gondola lift",
+  "Car charging": "ev electric vehicle power", Parking: "car park space",
+  Fuel: "petrol gas station pump", "Boarding pass": "flight ticket code",
+  Luggage: "suitcase baggage travel",
+
+  // Outdoors
+  Tree: "oak foliage", Forest: "pine woodland trees", Mountains: "summit peaks altitude",
+  Volcano: "eruption lava", Landscape: "hills sun scenery", River: "stream creek water",
+  Island: "tropical palm", Beach: "coast parasol holiday", Cactus: "desert succulent",
+  Flower: "bloom blossom garden", Grass: "lawn blades", Seedling: "sprout grow",
+  Paw: "pet animal", Bird: "wildlife nature", Fish: "aquatic wildlife", Butterfly: "insect wings",
+  Binoculars: "observe explore view", Backpack: "rucksack pack", Campfire: "bonfire logs",
+  Trail: "outdoor hike path",
+
+  // Weather
+  "Partly cloudy": "sun clouds day", "Cloudy night": "moon clouds", Rain: "showers wet",
+  Drizzle: "light rain", Snow: "winter flakes", Thunderstorm: "lightning storm", Fog: "mist haze",
+  Tornado: "twister cyclone", Rainbow: "arc sky", Sunrise: "dawn morning", Sunset: "dusk evening",
+  "Wind direction": "windsock breeze", "Air pressure": "barometer", "Moon phases": "lunar cycle",
+  Eclipse: "solar lunar", Waves: "ocean sea", Tide: "water level",
+  Umbrella: "precipitation shelter", "UV index": "ultraviolet sun",
+  "Heat wave": "hot temperature",
+
+  // Activity
+  Footsteps: "steps stride shoes", Walking: "walk person", Running: "run jogging",
+  Hiking: "hike trek backpack", Cycling: "bike riding", Swimming: "pool water swim",
+  Rowing: "oar boat", Yoga: "meditate pose", "Strength training": "dumbbell gym weights",
+  Stretching: "flexibility warm up", "Climb stairs": "floors ascent", Skating: "ice glide",
+  "Jump rope": "skipping cardio", "Personal best": "record performance",
+  "Running shoe": "sneaker trainer", "Active time": "exercise duration",
+  "Activity rings": "fitness movement goals", "Training plan": "gym workout schedule",
+
+  // Sport
+  Football: "soccer ball", Basketball: "ball court", Tennis: "racket court",
+  "Table tennis": "ping pong paddle", Baseball: "pitch ball", Cricket: "bat wicket",
+  Rugby: "oval ball", Golf: "putt flag", "Ice hockey": "puck stick", Skiing: "skis snow",
+  Bowling: "pins ball", "Basketball hoop": "basket net", Podium: "winner places",
+  Scoreboard: "score match result", Whistle: "referee coach", Jersey: "shirt uniform",
+
+  // Wellbeing
+  "Heart rate": "pulse bpm", Sleep: "rest night", Hydration: "water drink",
+  Breathing: "lungs inhale", "Mindful pause": "mindfulness meditation lotus",
+  "Body weight": "scale mass", "First aid": "health kit", Medicine: "pill capsule",
+  Bandage: "plaster dressing", Stethoscope: "doctor health", Tooth: "dental dentist",
+  "Blood donation": "donor drop", "Rest day": "nap bed", "Mood diary": "emotion journal",
+  Recovery: "rest health check", "Sleep schedule": "bedtime routine",
+
+  // Commerce
+  "Shopping bag": "retail tote", Basket: "shopping groceries", Store: "shop storefront",
+  Receipt: "till bill proof purchase", Coupon: "discount voucher", "Gift card": "present credit",
+  "Wish list": "wishlist favorites", "Order placed": "checkout success",
+  Shipping: "parcel delivery box", "Track parcel": "shipment tracking package",
+  "Return parcel": "exchange send back", "Pickup point": "collection location",
+  Inventory: "stock warehouse", "Sold out": "unavailable stock", Sizes: "clothing dimensions fit",
+  Hanger: "wardrobe clothing", "Compare products": "scales comparison weigh",
+  "Point of sale": "pos payment register",
+
+  // Finance
+  Wallet: "purse money", "Payment card": "credit debit card", Cash: "money banknote",
+  Coins: "change currency", Savings: "piggy bank deposit", Bank: "institution account",
+  Invoice: "payment bill statement", "Split bill": "shared expenses",
+  "Recurring payment": "subscription automatic renewal direct debit",
+  "Money transfer": "send payment", "Account balance": "funds balance",
+  "Exchange rate": "currency convert forex", Budget: "limit plan spending",
+  Refund: "return money cashback", "Card reader": "payment terminal",
+  "Contactless payment": "nfc tap pay",
+
+  // Food
+  Coffee: "mug cafe cup", Teapot: "tea pot brew", Drink: "straw glass juice", Wine: "glass bar",
+  Soup: "bowl warm", "Cooking pot": "recipe stew", "Frying pan": "skillet cook",
+  "Chef hat": "kitchen restaurant cook", Bread: "loaf bakery", Pizza: "slice delivery",
+  Burger: "sandwich fast food", Fruit: "apple produce", Vegetables: "carrot produce",
+  Cake: "birthday dessert", "Ice cream": "cone dessert", Egg: "breakfast",
+  "Wheat free": "gluten free dietary", Groceries: "food shopping bag",
+
+  // Computing
+  "Command line": "shell prompt cli", "Split terminal": "console panes",
+  "Command palette": "quick actions launcher", "Window stack": "app switcher windows",
+  "Window tiling": "tile arrange panels", "Minimise window": "minimize window hide",
+  "Close window": "dismiss window", "Remote desktop": "screen control access",
+  Eject: "remove disk unmount", Backspace: "erase delete key", "Return key": "enter keyboard",
+  "Tab key": "keyboard indentation", Shift: "modifier keyboard",
+  "Caps lock": "uppercase modifier", Option: "alt modifier", Control: "ctrl modifier",
+  Escape: "esc cancel key", "Space bar": "spacebar keyboard",
+  "On-screen keyboard": "virtual typing software", Trackball: "mouse ball input",
+  "Hard reset": "restart reboot stop", "Process memory": "ram memory chip",
+
+  // Science
+  Atom: "atomic physics", Orbit: "planet astronomy", Telescope: "stars astronomy",
+  Microscope: "lens observation", "Test tube": "experiment vial", Beaker: "chemistry glass",
+  Molecule: "structure chemistry", "DNA helix": "genetics strands", Geometry: "triangle maths",
+  "Square root": "radical math", Infinity: "unlimited math", "Sine wave": "frequency signal",
+  "Right angle": "degrees maths",
+
+  // Tools
+  Wrench: "spanner repair maintenance", Screwdriver: "driver tool", Pliers: "grip tool",
+  "Tape measure": "length ruler", Level: "spirit bubble alignment", Clamp: "vice grip",
+  Toolbox: "toolkit case", Ladder: "steps climb", Gloves: "hands protection",
+  Helmet: "hard hat safety", Brush: "cleaning broom", Bucket: "pail cleaning",
+  Flashlight: "torch light", "Light switch": "wall rocker power",
+  "Measuring cup": "quantity kitchen", "Safety vest": "workwear reflective",
+  "Floor plan": "room architecture blueprint",
 };
