@@ -23,15 +23,15 @@ mkdirSync(out, { recursive: true });
 writeFileSync(new URL("directions.html", out), page.replace("<!-- drawings -->", rows));
 const current = page.replace("Icon studies · 01", "Icons · Calibration")
   .replace("Icon studies", "Icons")
-  .replace("<!-- drawings -->", row(baseline, "Bold <span>Calibration set</span>"));
+  .replace("<!-- drawings -->", row(baseline, "Inkset <span>Calibration set</span>"));
 writeFileSync(new URL("baseline.html", out), current);
-const family = page.replace("Icon studies · 01", "Icons · Bold")
-  .replace("Icon studies", "Bold · 36 icons")
+const family = page.replace("Icon studies · 01", "Icons · Inkset")
+  .replace("Icon studies", "Inkset · 36 icons")
   .replace("<!-- drawings -->", catalogue)
   .replace("</style>", readFileSync(new URL("catalogue.css", import.meta.url), "utf8") + "</style>");
 writeFileSync(new URL("calibration.html", out), family);
 const review = page.replace("Icon studies · 01", "Icons · Essentials")
-  .replace("Icon studies", "Bold · Essentials")
+  .replace("Icon studies", "Inkset · Essentials")
   .replace("<!-- drawings -->", library)
   .replace("</style>", readFileSync(new URL("library.css", import.meta.url), "utf8") + "</style>");
 writeFileSync(new URL("essentials.html", out), review);
@@ -46,8 +46,8 @@ const columns = ["Original Bold", "Midpoint", "Soft corners"].map((label, i) => 
     <div class="strip inverse">${icon("Home")}${icon("Search")}${icon("Folder")}${icon("Add")}</div>
     </section>`;
 }).join("");
-const corners = page.replace("Icon studies · 01", "Bold · Home and Folder")
-  .replace("Icon studies", "Bold · Home and Folder")
+const corners = page.replace("Icon studies · 01", "Inkset · Home and Folder")
+  .replace("Icon studies", "Inkset · Home and Folder")
   .replace("<!-- drawings -->", `<article>${columns}</article>`)
   .replace("</style>", readFileSync(new URL("corners.css", import.meta.url), "utf8") + "</style>");
 writeFileSync(new URL("corners.html", out), corners);

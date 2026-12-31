@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { entries } from "../icons/index.mjs";
 import { drawings, webName } from "../exports/build.mjs";
 
-const { chromium } = createRequire(import.meta.url)(process.env.BOLD_PLAYWRIGHT || "playwright");
+const { chromium } = createRequire(import.meta.url)(process.env.INKSET_PLAYWRIGHT || "playwright");
 const read = file => readFileSync(new URL("../out/packages/web/" + file, import.meta.url), "utf8");
 const browser = await chromium.launch({args: ["--renderer-process-limit=2"]});
 try {
@@ -28,7 +28,7 @@ try {
       const choices = [[24, false, ""], ...(icon.compact ? [[16, false, "-compact"]] : []),
         ...(icon.saved ? [[24, true, "-saved"]] : [])];
       for (const [size, saved, suffix] of choices) {
-        const id = "bold-" + icon.id + suffix;
+        const id = "inkset-" + icon.id + suffix;
         const node = createIcon(icon, {size, saved});
         const symbol = document.getElementById(id);
         assert(node instanceof SVGSVGElement && symbol instanceof SVGSymbolElement, id);

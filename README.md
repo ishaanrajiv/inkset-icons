@@ -1,6 +1,6 @@
-# Bold
+# Inkset
 
-A private family of interface icons for Apple platforms and the web. Solid forms carry simple actions. Distinct supporting parts can use 60% of the same ink.
+A family of interface icons for Apple platforms and the web. Solid forms carry simple actions. Distinct supporting parts can use 60% of the same ink.
 
 ## Browse
 
@@ -46,11 +46,17 @@ See the [integration examples](exports/README.md) for labelled controls and dire
 
 ## Check a change
 
-Run `node --test`. Rebuild the catalogue before running the optional checks below. They require a local Playwright installation with Chromium. Set `BOLD_PLAYWRIGHT` to an absolute module path if Playwright is installed outside the checkout.
+Run `node --test`. Rebuild the catalogue before running the optional checks below. They require a local Playwright installation with Chromium. Set `INKSET_PLAYWRIGHT` to an absolute module path if Playwright is installed outside the checkout.
 
 - `node scripts/check-browser.mjs` exercises sizes, themes, keyboard controls, search, state, shortlist and SVG download without a network connection.
 - `node scripts/check-artwork.mjs` checks raster bounds, empty drawings and duplicates. Inspect `out/optical-audit.json` for close neighbours and unusual ink weights. A simple minus and a filled monitor naturally occupy different areas.
 
-After building the packages, `node scripts/check-exports.mjs` checks the web API against the emitted sprite in offline Chromium. Check the declarations with `tsc --module nodenext --target es2022 --strict --noEmit exports/web/verify.mts`. Use `swift test -j 4 --package-path out/packages/BoldIcons` for identifiers and variants. Linux also checks the source assets. Verify compiled template rendering in Xcode on the target platforms.
+After building the packages, `node scripts/check-exports.mjs` checks the web API against the emitted sprite in offline Chromium. Check the declarations with `tsc --module nodenext --target es2022 --strict --noEmit exports/web/verify.mts`. Use `swift test -j 4 --package-path out/packages/Inkset` for identifiers and variants. Linux also checks the source assets. Verify compiled template rendering in Xcode on the target platforms.
 
-The build preserves earlier studies as `out/essentials.html`, `out/calibration.html`, `out/baseline.html`, `out/directions.html` and `out/corners.html`. No package has been published. No licence for the drawings has been granted.
+The build preserves earlier studies as `out/essentials.html`, `out/calibration.html`, `out/baseline.html`, `out/directions.html` and `out/corners.html`. No package has been published to a registry.
+
+## Licence
+
+The drawings and code are [MIT licensed](LICENSE). Geist, used by the catalogue, has its own [SIL Open Font License](catalogue/Geist-OFL.txt).
+
+The licence covers the drawings. It gives no rights to trademarks they may depict. Bluetooth is a trademark of Bluetooth SIG, which sets its own rules for using the logo.

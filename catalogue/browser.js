@@ -7,7 +7,7 @@ const dialog = document.querySelector("dialog");
 const groups = new Map();
 const phase = get("phase"), family = get("family"), query = get("query");
 const size = get("size");
-const storage = "bold.shortlist.1";
+const storage = "inkset.shortlist.1";
 let picks = new Set();
 try {
   const list = JSON.parse(localStorage.getItem(storage) ?? "[]");
@@ -149,7 +149,7 @@ get("show-picks").onclick = () => { shortlisted = !shortlisted; applyFilters(); 
 get("save-picks").onclick = () => {
   const list = [...picks].map(id => keys.get(id).name + " (" + id + ")").join("\n");
   const link = document.createElement("a");
-  download(link, "bold-shortlist.txt", "text/plain", list + "\n");
+  download(link, "inkset-shortlist.txt", "text/plain", list + "\n");
   link.click();
 };
 get("mark").onclick = () => {

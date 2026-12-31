@@ -5,7 +5,7 @@ import { writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { entries } from "../icons/index.mjs";
 
-const { chromium } = createRequire(import.meta.url)(process.env.BOLD_PLAYWRIGHT || "playwright");
+const { chromium } = createRequire(import.meta.url)(process.env.INKSET_PLAYWRIGHT || "playwright");
 const browser = await chromium.launch({args:["--renderer-process-limit=2"]});
 const page = await browser.newPage({offline:true});
 const sizes = [12,16,20,24,32,48,96];

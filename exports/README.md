@@ -1,6 +1,6 @@
-# Bold icons
+# Inkset
 
-Private build for the web, iOS, macOS and tvOS. Keep the package folders together with their contents. The manifest maps each concept to its SVG name, JavaScript constant, Swift case, family and available variants. The exported drawings are reserved for private use.
+Local build for the web, iOS, macOS and tvOS. Keep the package folders together with their contents. The manifest maps each concept to its SVG name, JavaScript constant, Swift case, family and available variants. The drawings and code are under the MIT licence in `LICENSE`. Keep its notice with any copy.
 
 ## Web
 
@@ -27,16 +27,16 @@ For direct SVG use, take a file from `web/svg/` or reference a symbol in `web/sp
 
 ```html
 <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
-  <use href="./web/sprite.svg#bold-play"></use>
+  <use href="./web/sprite.svg#inkset-play"></use>
 </svg>
 ```
 
 ## Apple platforms
 
-Add the local `BoldIcons` folder as a Swift package and link its library to the app target. The SwiftUI view draws a decorative template in the current foreground colour. The containing control supplies the label, state, focus behaviour and hit area.
+Add the local `Inkset` folder as a Swift package and link its library to the app target. The SwiftUI view draws a decorative template in the current foreground colour. The containing control supplies the label, state, focus behaviour and hit area.
 
 ```swift
-import BoldIcons
+import Inkset
 import SwiftUI
 
 struct ReadingBookmark: View {
@@ -46,7 +46,7 @@ struct ReadingBookmark: View {
         Button {
             saved.toggle()
         } label: {
-            BoldIcon.bookmark(saved: saved, size: 20)
+            InksetIcon.bookmark(saved: saved, size: 20)
         }
         .accessibilityLabel("Bookmark")
         .accessibilityValue(saved ? "Saved" : "Not saved")
@@ -54,10 +54,10 @@ struct ReadingBookmark: View {
 }
 ```
 
-Use `BoldIcon(.play, size: 24)` for an ordinary drawing. The package targets iOS 15, macOS 12 and tvOS 15 or later.
+Use `InksetIcon(.play, size: 24)` for an ordinary drawing. The package targets iOS 15, macOS 12 and tvOS 15 or later.
 
 ## Size and state
 
-Both APIs use a default size of 24. At 16 px on the web or 16 pt on Apple platforms and below, a compact drawing is chosen where available. Direct file and sprite use requires choosing the variant explicitly, for example `keyboard-compact.svg` or `#bold-keyboard-compact`. The concept ID stays `keyboard`.
+Both APIs use a default size of 24. At 16 px on the web or 16 pt on Apple platforms and below, a compact drawing is chosen where available. Direct file and sprite use requires choosing the variant explicitly, for example `keyboard-compact.svg` or `#inkset-keyboard-compact`. The concept ID stays `keyboard`.
 
 Bookmark alone switches from outline to fill when saved. The direct file is `bookmark-saved.svg`. Other controls should communicate selection through the host control. Preserve contrast for the supporting ink and test the finished controls in both appearances.

@@ -5,45 +5,45 @@ import UIKit
 #elseif canImport(AppKit)
 import AppKit
 #endif
-@testable import BoldIcons
+@testable import Inkset
 
-final class BoldIconsTests: XCTestCase {
+final class InksetTests: XCTestCase {
     private var assetNames: Set<String> {
-        Set(BoldIconName.allCases.flatMap { name in
-            [BoldIcon(name), BoldIcon(name, size: 16)]
-        }.map(\.assetName) + [BoldIcon.bookmark(saved: true).assetName])
+        Set(InksetIconName.allCases.flatMap { name in
+            [InksetIcon(name), InksetIcon(name, size: 16)]
+        }.map(\.assetName) + [InksetIcon.bookmark(saved: true).assetName])
     }
 
     func testIdentifiersAndVariants() {
-        let all = BoldIconName.allCases
-        XCTAssertEqual(Set(all.map { BoldIcon($0).assetName }).count, all.count)
-        XCTAssertEqual(BoldIcon(.home).assetName, "bold-home")
-        XCTAssertEqual(BoldIcon(.keyboard, size: 16).assetName, "bold-keyboard-compact")
-        XCTAssertEqual(BoldIcon(.keyboard, size: 17).assetName, "bold-keyboard")
-        XCTAssertEqual(BoldIcon(.play, size: 12).assetName, "bold-play")
-        XCTAssertEqual(BoldIcon.bookmark(saved: true, size: 16).assetName, "bold-bookmark-saved")
-        XCTAssertEqual(BoldIcon.bookmark(saved: false), BoldIcon(.bookmark))
+        let all = InksetIconName.allCases
+        XCTAssertEqual(Set(all.map { InksetIcon($0).assetName }).count, all.count)
+        XCTAssertEqual(InksetIcon(.home).assetName, "inkset-home")
+        XCTAssertEqual(InksetIcon(.keyboard, size: 16).assetName, "inkset-keyboard-compact")
+        XCTAssertEqual(InksetIcon(.keyboard, size: 17).assetName, "inkset-keyboard")
+        XCTAssertEqual(InksetIcon(.play, size: 12).assetName, "inkset-play")
+        XCTAssertEqual(InksetIcon.bookmark(saved: true, size: 16).assetName, "inkset-bookmark-saved")
+        XCTAssertEqual(InksetIcon.bookmark(saved: false), InksetIcon(.bookmark))
     }
 }
 
 #if os(Linux)
-extension BoldIconsTests {
+extension InksetTests {
     func testSourceAssetsMatchThePublicAPI() throws {
-        let base = try XCTUnwrap(Bundle.module.resourceURL).appendingPathComponent("Bold.xcassets")
+        let base = try XCTUnwrap(Bundle.module.resourceURL).appendingPathComponent("Inkset.xcassets")
         let files = try FileManager.default.contentsOfDirectory(atPath: base.path)
         let folders = Set(files.filter { $0.hasSuffix(".imageset") })
         let names = assetNames
         XCTAssertEqual(Set(names.map { $0 + ".imageset" }), folders)
         for asset in names {
             let folder = base.appendingPathComponent(asset + ".imageset")
-            let file = folder.appendingPathComponent(String(asset.dropFirst("bold-".count)) + ".svg")
+            let file = folder.appendingPathComponent(String(asset.dropFirst("inkset-".count)) + ".svg")
             let svg = try String(contentsOf: file, encoding: .utf8)
             XCTAssertTrue(svg.contains("viewBox=\"0 0 24 24\""), asset)
         }
     }
 }
 #elseif canImport(UIKit) || canImport(AppKit)
-extension BoldIconsTests {
+extension InksetTests {
     @MainActor
     func testCompiledTemplates() async throws {
         let bundle = Bundle.module
