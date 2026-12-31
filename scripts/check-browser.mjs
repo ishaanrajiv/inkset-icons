@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { entries, phases } from "../icons/index.mjs";
 
-const { chromium } = createRequire(import.meta.url)(process.env.BOLD_PLAYWRIGHT || "playwright");
+const { chromium } = createRequire(import.meta.url)(process.env.INKSET_PLAYWRIGHT || "playwright");
 const browser = await chromium.launch({args:["--renderer-process-limit=2"]});
 const url = new URL("../out/index.html", import.meta.url);
 const page = await browser.newPage({offline:true, reducedMotion:"reduce"});

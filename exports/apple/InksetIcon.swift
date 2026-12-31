@@ -2,12 +2,12 @@ import Foundation
 
 /// A drawing for a labelled control. The containing control owns accessibility,
 /// input handling and its hit area. Sizes are given in points.
-public struct BoldIcon: Equatable, Sendable {
-    public let name: BoldIconName
+public struct InksetIcon: Equatable, Sendable {
+    public let name: InksetIconName
     public let size: CGFloat
     private var isSaved = false
 
-    public init(_ name: BoldIconName, size: CGFloat = 24) {
+    public init(_ name: InksetIconName, size: CGFloat = 24) {
         precondition(size.isFinite && size > 0, "Size must be positive and finite")
         self.name = name
         self.size = size
@@ -28,14 +28,14 @@ public struct BoldIcon: Equatable, Sendable {
         } else {
             suffix = ""
         }
-        return "bold-" + name.rawValue + suffix
+        return "inkset-" + name.rawValue + suffix
     }
 }
 
 #if canImport(SwiftUI)
 import SwiftUI
 
-extension BoldIcon: View {
+extension InksetIcon: View {
     public var body: some View {
         Image(decorative: assetName, bundle: .module)
             .renderingMode(.template)
